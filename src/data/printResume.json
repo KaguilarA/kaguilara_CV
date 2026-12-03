@@ -1,0 +1,104 @@
+{
+  "title": {
+    "en": "Senior Full Stack Developer | Angular & Node.js",
+    "es": "Desarrollador Full Stack Senior | Angular y Node.js"
+  },
+  "summary": {
+    "en": "Senior Full Stack Developer with 8+ years building JavaScript/TypeScript applications. Develop Angular frontends and Node.js APIs, create component libraries shared across enterprise products, and improve rendering performance. Experience with MongoDB, authentication, transactional workflows and automated delivery. Available for remote roles from Costa Rica; professional working English.",
+    "es": "Desarrollador Full Stack Senior con más de 8 años creando aplicaciones JavaScript/TypeScript. Desarrollo interfaces Angular y APIs Node.js, creo bibliotecas de componentes compartidas entre productos empresariales y mejoro el rendimiento de renderizado. Experiencia en MongoDB, autenticación, flujos transaccionales y entrega automatizada. Disponible para trabajo remoto desde Costa Rica; inglés profesional."
+  },
+  "skills": [
+    {
+      "label": {
+        "en": "Frontend",
+        "es": "Frontend"
+      },
+      "items": "Angular, React, TypeScript, JavaScript, Signals, RxJS, NgRx, HTML, CSS"
+    },
+    {
+      "label": {
+        "en": "Backend & data",
+        "es": "Backend y datos"
+      },
+      "items": "Node.js, Express, REST APIs, MongoDB, MySQL, authentication, transactions",
+      "itemsEs": "Node.js, Express, APIs REST, MongoDB, MySQL, autenticación, transacciones"
+    },
+    {
+      "label": {
+        "en": "Delivery & architecture",
+        "es": "Entrega y arquitectura"
+      },
+      "items": "Git, GitHub Actions, CI/CD, AWS S3, Cloudflare, Render, automated testing",
+      "itemsEs": "Git, GitHub Actions, CI/CD, AWS S3, Cloudflare, Render, pruebas automatizadas"
+    }
+  ],
+  "experienceHighlights": {
+    "plannatech": {
+      "en": [
+        "Optimized rendering performance in enterprise Angular/React applications by reducing layout thrashing and redundant updates.",
+        "Modernized legacy Angular code with Signals, standalone components and current control flow; collaborated on architecture and TypeScript standards."
+      ],
+      "es": [
+        "Optimicé el rendimiento de aplicaciones empresariales Angular/React al reducir recálculos de diseño y actualizaciones redundantes.",
+        "Modernicé código Angular con Signals, componentes standalone y flujo de control actual; colaboré en arquitectura y estándares TypeScript."
+      ]
+    },
+    "clicklease": {
+      "en": [
+        "Built a reusable Angular/React component library shared across core products, standardizing interfaces and reducing duplicated UI work.",
+        "Collaborated with backend teams on Node.js REST APIs and data contracts; modernized frontend state management with NgRx.",
+        "Implemented micro-frontends with Webpack Module Federation and accessibility practices aligned with WCAG 2.1 AA."
+      ],
+      "es": [
+        "Desarrollé una biblioteca de componentes Angular/React compartida entre productos, estandarizando interfaces y reduciendo trabajo de UI duplicado.",
+        "Colaboré con backend en APIs REST Node.js y contratos de datos; modernicé la gestión de estado frontend con NgRx.",
+        "Implementé microfrontends con Webpack Module Federation y prácticas de accesibilidad alineadas con WCAG 2.1 AA."
+      ]
+    },
+    "konceptik": {
+      "en": [
+        "Designed JavaScript rendering engines and Canvas/WebGL systems used in 35+ commercial games for CoinBox Studio.",
+        "Optimized real-time graphics with PIXI.js, managed AWS S3 asset delivery and mentored engineers on performance and memory management."
+      ],
+      "es": [
+        "Diseñé motores de renderizado JavaScript y sistemas Canvas/WebGL utilizados en más de 35 juegos comerciales de CoinBox Studio.",
+        "Optimicé gráficos en tiempo real con PIXI.js, gestioné entrega de recursos con AWS S3 y orienté a desarrolladores en rendimiento y memoria."
+      ]
+    },
+    "interaction": {
+      "en": [
+        "Built responsive JavaScript/React applications integrated with AWS serverless services and MongoDB/MySQL."
+      ],
+      "es": [
+        "Desarrollé aplicaciones adaptables con JavaScript/React integradas con servicios serverless de AWS y MongoDB/MySQL."
+      ]
+    },
+    "infosgroup": {
+      "en": [
+        "Built Angular components and RxJS data flows for Procomer’s logistics and international shipment tracking platform."
+      ],
+      "es": [
+        "Desarrollé componentes Angular y flujos de datos RxJS para la plataforma de logística y seguimiento de envíos internacionales de Procomer."
+      ]
+    },
+    "machetico": {
+      "en": [
+        "Build Angular/Node.js applications for commerce, messaging and legal workflows: Taurus, Megaphone and Folio, covering inventory, checkout, WhatsApp/email and PDF/DOCX generation.",
+        "Design and implement seven independent backend services with Express, TypeScript and MongoDB; separate identity, catalog, subscriptions, media, messaging and payments with scoped authorization and idempotent operations.",
+        "Publish machetico-ui on npm: reusable Angular components with accessible interaction, Signals and public documentation for the MacheTico applications.",
+        "Validate permissions, transactions and retry behavior with isolated integration tests; maintain automated builds and delivery workflows with GitHub Actions."
+      ],
+      "es": [
+        "Desarrollo aplicaciones Angular/Node.js para comercio, mensajería y gestión legal: Taurus, Megaphone y Folio, con inventario, checkout, WhatsApp/correo y generación PDF/DOCX.",
+        "Diseño e implemento siete servicios backend independientes con Express, TypeScript y MongoDB; separo identidad, catálogo, suscripciones, imágenes, mensajería y pagos con autorización por ámbito y operaciones idempotentes.",
+        "Publico machetico-ui en npm: componentes Angular reutilizables con interacción accesible, Signals y documentación pública para las aplicaciones de MacheTico.",
+        "Valido permisos, transacciones y reintentos mediante pruebas de integración aisladas; mantengo flujos de compilación y entrega automatizados con GitHub Actions."
+      ]
+    }
+  },
+  "certificationTitles": [
+    "Web Development Diploma",
+    "Software Architecture & Design of Modern Large Scale Systems",
+    "Advanced Angular: Take Your Foundations to the Next Level - 2022"
+  ]
+}

@@ -62,219 +62,55 @@
 }
 
 @media print {
-  @page {
-    margin: 3.72em 4.32em;
-    size: letter portrait;
-  }
+  @page { size: letter portrait; margin: 16mm 17mm; }
   body {
     margin: 0 !important;
-    background: #fff !important;
-    color: #273449 !important;
-    font-family: Arial, Helvetica, sans-serif !important;
-    font-size: 0.758333em !important;
-    line-height: 1.31 !important;
+    background: white !important;
+    color: #172238 !important;
+    font: 10.5pt/1.34 Arial, Helvetica, sans-serif !important;
     overflow: visible !important;
   }
-
-  #root {
-    display: none !important;
-  }
-
+  #root { display: none !important; }
   #resume-print {
     display: block !important;
     width: 100%;
-    color: #273449 !important;
-    background: #fff !important;
-    font-family: Arial, Helvetica, sans-serif !important;
+    color: #172238 !important;
+    background: white !important;
+    font: inherit;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
-
-  #resume-print * {
-    box-sizing: border-box;
-  }
-
-  #resume-print h1 {
-    margin: 0;
-    color: #202b3d !important;
-    text-align: center;
-    font-size: 2.857143em;
-    line-height: 1.12;
-    font-weight: 700;
-  }
-
-  #resume-print a {
-    color: inherit !important;
-    text-decoration: none;
-  }
-
-  #resume-print .resume-contact {
-    margin: 3.84em 0 1.76em;
-    text-align: center;
-    font-size: 0.989011em;
-  }
-
-  #resume-print .resume-role {
-    margin: 0 0 2.16em;
-    color: #2563eb !important;
-    text-align: center;
-    font-size: 1.208791em;
-    font-weight: 700;
-  }
-
-  #resume-print .resume-rule {
-    height: 0.2475em;
-    margin-bottom: 0.2475em;
-    border-bottom: 0.0824em solid #8792a3;
-    background: #172238 !important;
-  }
-
-  #resume-print .resume-summary {
-    margin: 1.92em 0 1.6em;
-    font-size: 0.989011em;
-    font-style: italic;
-    line-height: 1.36;
-  }
-
-  #resume-print .resume-section {
-    margin: 0 0 1.9em;
-    break-inside: auto;
-  }
-
+  #resume-print * { box-sizing: border-box; }
+  #resume-print h1 { margin: 0; font-size: 24pt; line-height: 1.1; font-weight: 700; }
+  #resume-print a { color: inherit !important; text-decoration: underline; text-underline-offset: 2px; }
+  #resume-print .resume-role { margin: 5pt 0; font-size: 12pt; font-weight: 700; }
+  #resume-print .resume-contact { margin: 0 0 10pt; font-size: 9.5pt; line-height: 1.5; }
+  #resume-print .resume-summary { margin: 0 0 12pt; }
+  #resume-print .resume-section { margin: 0 0 12pt; break-inside: auto; }
   #resume-print h2 {
-    margin: 0 0 0.576em;
-    color: #1e293b !important;
-    font-size: 1.098901em;
+    margin: 0 0 7pt;
+    padding-bottom: 3pt;
+    border-bottom: 1px solid #a9b3c1;
+    font-size: 10.5pt;
     font-weight: 700;
-  }
-
-  #resume-print .resume-section-rule {
-    margin-bottom: 0.712em;
-    border-top: 0.0824em solid #cbd5e1;
-  }
-
-  #resume-print .resume-competencies p {
-    margin: 0 0 0.356em;
-  }
-
-  #resume-print .resume-experience {
-    margin: 0 0 1.425em;
-    break-inside: avoid;
-  }
-
-  #resume-print .resume-experience:has(.resume-nested-projects) {
-    break-inside: auto;
-  }
-
-  #resume-print .resume-nested-projects {
-    margin: 0.8em 0 0 1em;
-    padding-left: 1em;
-    border-left: 1px solid #cbd5e1;
-  }
-
-  #resume-print .resume-nested-project {
-    margin-top: 0.8em;
-    break-inside: avoid;
-  }
-
-  #resume-print .resume-nested-projects h4,
-  #resume-print .resume-nested-projects h5 {
-    font-weight: 700;
+    letter-spacing: 0.3pt;
     break-after: avoid;
   }
-
-  #resume-print .resume-nested-project nav {
-    display: flex;
-    gap: 1em;
-    margin-top: 0.4em;
-  }
-
-  #resume-print .resume-entry-heading {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 1.187em;
-    margin-bottom: 0.356em;
-  }
-
-  #resume-print h3 {
-    margin: 0;
-    color: #172238 !important;
-    font-size: 1.032967em;
-    font-weight: 700;
-  }
-
-  #resume-print .resume-entry-heading em {
-    color: #2563eb !important;
-    font-style: normal;
-  }
-
-  #resume-print time {
-    color: #64748b !important;
-    white-space: nowrap;
-    font-size: 0.89011em;
-  }
-
-  #resume-print ul {
-    margin: 0;
-    padding-left: 1.425em;
-  }
-
-  #resume-print li {
-    margin: 0 0 0.277em;
-  }
-
-  #resume-print .resume-technologies {
-    margin: 0.225em 0 0;
-    color: #475569 !important;
-    font-size: 0.879121em;
-  }
-
-  #resume-print .resume-projects,
+  #resume-print .resume-competencies p { margin: 0 0 3pt; }
+  #resume-print .resume-experience { margin: 0 0 10pt; break-inside: avoid; }
+  #resume-print .resume-entry-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
+  #resume-print h3 { margin: 0; font-size: 11pt; font-weight: 700; }
+  #resume-print time { white-space: nowrap; font-size: 9.5pt; }
+  #resume-print .resume-position { margin: 1pt 0 4pt; font-weight: 700; }
+  #resume-print .resume-project-type { font-weight: 400; font-size: 9pt; }
+  #resume-print ul { margin: 0; padding-left: 14pt; list-style: disc; }
+  #resume-print li { margin: 0 0 3pt; orphans: 2; widows: 2; }
+  #resume-print .resume-links { margin: 5pt 0 0; font-size: 9.5pt; }
+  #resume-print .resume-open-source,
   #resume-print .resume-education,
-  #resume-print .resume-languages {
-    break-inside: avoid;
-  }
-
-  #resume-print .resume-project {
-    margin-bottom: 1.03em;
-  }
-
-  #resume-print .resume-project p {
-    margin: 0.277em 0 0 1.425em;
-  }
-
-  #resume-print .resume-subheading {
-    margin: 0.766em 0 0.345em;
-    color: #334155 !important;
-  }
-
-  #resume-print .resume-project-list {
-    list-style: disc;
-  }
-
-  #resume-print .resume-education ul,
-  #resume-print .resume-languages ul {
-    list-style: none;
-    padding: 0;
-  }
-
-  #resume-print .resume-education li {
-    position: relative;
-    padding-right: 5.934em;
-  }
-
-  #resume-print .resume-education li time {
-    position: absolute;
-    right: 0;
-    top: 0;
-  }
-
-  #resume-print .resume-education a {
-    color: #2563eb !important;
-  }
-
-  #resume-print .resume-languages {
-    margin-bottom: 0;
-  }
+  #resume-print .resume-languages { break-inside: avoid; }
+  #resume-print .resume-open-source p,
+  #resume-print .resume-languages p { margin: 0; }
+  #resume-print .resume-education ul { padding: 0; list-style: none; }
+  #resume-print .resume-languages { margin-bottom: 0; }
 }
