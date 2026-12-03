@@ -2,7 +2,8 @@ import React, { useState } from 'react';
 import { PERSONAL_INFO } from '../data/resumeData';
 import { Mail, Phone, MapPin, Download, Check, ExternalLink, ArrowRight, MessageCircle, Palette } from 'lucide-react';
 import { GithubIcon } from './icons/GithubIcon';
-import { useTranslate } from '../i18n';
+import { useLanguage, useTranslate } from '../i18n';
+import { getResumeDownload } from '../data/resumeDownloads';
 
 interface HeroSectionProps {
   onSelectSection: (id: string) => void;
@@ -14,6 +15,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 }) => {
   const [copied, setCopied] = useState<boolean>(false);
   const t = useTranslate();
+  const { language } = useLanguage();
 
   const handleCopyEmail = () => {
     navigator.clipboard.writeText(PERSONAL_INFO.email);
@@ -132,14 +134,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             <span>{copied ? t('Email Copied!') : PERSONAL_INFO.email}</span>
           </button>
 
-          <button
-            onClick={() => window.print()}
+          <a
+            {...getResumeDownload(language)}
             className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 text-slate-200 border border-slate-700 font-mono text-xs sm:text-sm transition-all hover:scale-[1.02] active:scale-[0.98]"
-            title={t('Print or Save PDF')}
+            title={t('Download CV')}
           >
             <Download className="w-4 h-4 text-purple-400" />
             <span>{t('Download CV')}</span>
-          </button>
+          </a>
         </div>
 
         {/* Executive Stats Row */}

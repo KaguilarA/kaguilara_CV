@@ -20,14 +20,18 @@ translated content.
 
 ### Concise PDF for applications
 
-The print/export buttons render `ResumePrint` with curated bilingual content from
+The download buttons serve the reviewed two-page PDFs in `public/cv` directly,
+using the selected language and an explicit download filename. Native browser
+printing still renders `ResumePrint` with curated bilingual content from
 `src/data/printResume.json`. This is a concise Senior Full Stack (Angular/Node.js)
 CV, separate from the full portfolio data. Keep it within two Letter pages at
 100% scale, with readable 10.5pt body text and searchable text. Do not copy the
 project/service catalog or all certifications into it. MacheTico stays one entry,
 with its projects summarized inside it and its independent status explicit.
 
-After editing print content or styles, export both languages using browser print
+After editing print content or styles, regenerate and replace both
+`public/cv/Kevin-Aguilar-CV-{en,es}.pdf` files before deployment. Export both
+languages using browser print
 with CSS page size and browser headers/footers disabled. Check the page count,
 render every page for visual review, and verify text extraction and links.
 

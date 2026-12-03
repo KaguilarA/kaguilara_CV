@@ -1,5 +1,6 @@
 import React from 'react';
-import { Printer } from 'lucide-react';
+import { Download } from 'lucide-react';
+import { getResumeDownload } from '../data/resumeDownloads';
 import { GithubIcon } from './icons/GithubIcon';
 import { useLanguage, useTranslate } from '../i18n';
 
@@ -78,14 +79,15 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             <GithubIcon className="w-4 h-4" />
           </a>
 
-          {/* Quick Print CV */}
-          <button
-            onClick={() => window.print()}
+          {/* Download the concise PDF in the selected language. */}
+          <a
+            {...getResumeDownload(language)}
             className="hidden sm:flex p-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-400 hover:text-sky-400 transition-colors"
-            title={t('Print or Export PDF')}
+            title={t('Download CV')}
+            aria-label={t('Download CV')}
           >
-            <Printer className="w-4 h-4" />
-          </button>
+            <Download className="w-4 h-4" />
+          </a>
         </div>
       </div>
     </header>
