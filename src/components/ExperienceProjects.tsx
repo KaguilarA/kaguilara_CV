@@ -8,7 +8,7 @@ export const ExperienceProjects = ({ projects, print = false }: { projects: Expe
       <h4 className={print ? '' : 'text-xs font-mono text-slate-400 uppercase tracking-wider'}>{t('Projects & Libraries')}</h4>
       {projects.map(project => (
         <section key={project.id} className={print ? 'resume-nested-project' : 'rounded-xl border border-slate-700/70 bg-slate-950/40 p-4 space-y-3'}>
-          <h5 className={print ? '' : 'text-base font-bold text-sky-400'}>{project.name}</h5>
+          <h5 className={print ? '' : 'text-base font-bold text-sky-400'}>{t(project.name)}</h5>
           <p className={print ? '' : 'text-sm text-slate-300 leading-relaxed'}>{t(project.summary)}</p>
           <ul className={print ? '' : 'list-disc pl-5 space-y-2 text-xs md:text-sm text-slate-300'}>
             {project.highlights.map(highlight => <li key={highlight}>{t(highlight)}</li>)}

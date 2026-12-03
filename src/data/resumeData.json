@@ -47,14 +47,16 @@
       "location": "Costa Rica",
       "type": "Project Work",
       "isCurrent": true,
-      "summary": "Full stack development and software architecture at MacheTico, including its business platform, Taurus, Megaphone Messenger, Folio (Lawyer-up), and the open-source Angular library machetico-ui.",
+      "summary": "Full stack development and software architecture at MacheTico, including its business platform, seven independent backend services, Taurus, Megaphone Messenger, Folio (Lawyer-up), and the open-source Angular library machetico-ui.",
       "highlights": [
         "Design the multi-tenant software architecture, connecting a React frontend with a Node.js and Express backend and a MongoDB data layer.",
         "Develop backend APIs and authentication flows with JWT, httpOnly cookies, bcrypt password hashing, and tenant-scoped access controls.",
         "Build reusable frontend interfaces and configurable branding with shared components, tenant themes, and accessible color contrast.",
         "Structure the application for multiple business types, including restaurants, clinics, hotels, and online stores, within a shared codebase.",
         "Manage deployment workflows with GitHub Actions, Cloudflare, and Render for the frontend and backend.",
-        "Implement Cloudflare Workers that send requests to reactivate the backend hosted on Render."
+        "Implement Cloudflare Workers that send requests to reactivate the backend hosted on Render.",
+        "Design and implement seven independent HTTP backend services for identity, catalog, subscriptions, images, WhatsApp, email, and payments using Node.js, Express 5, strict TypeScript, and MongoDB through OWL.",
+        "Define service boundaries, application/organization isolation, per-request identity validation, idempotent operations, and standalone compiled and obfuscated runtime artifacts; validate behavior with isolated integration and artifact tests."
       ],
       "technologies": [
         "JavaScript",
@@ -68,9 +70,50 @@
         "GitHub Actions",
         "Cloudflare",
         "Cloudflare Workers",
-        "Render"
+        "Render",
+        "Angular",
+        "TypeScript",
+        "Express 5",
+        "Microservices",
+        "owl-expressjs-utils",
+        "MongoDB Transactions",
+        "WAHA",
+        "Nodemailer",
+        "Sharp",
+        "Cloudinary",
+        "ONVO"
       ],
       "projects": [
+        {
+          "id": "machetico-backend-services",
+          "name": "MacheTico Backend Services",
+          "summary": "Develop seven independent services with server-to-server HTTP contracts and centralized authorization, separating reusable infrastructure from application business logic.",
+          "highlights": [
+            "MacheTico-Auth: implement revocable opaque sessions, inactivity and absolute expiry, scoped roles/permissions, and identity introspection for consuming backends.",
+            "MacheTico-Catalog: manage products, prices, dated promotions, and unit/milliliter inventory with MongoDB transactions, immutable movement history, revision checks, and idempotent stock adjustments.",
+            "MacheTico-Subscriptions: implement versioned plans, organization/user entitlements, trials, grace periods, calendar-aware renewals, and audited administrative lifecycle commands.",
+            "MacheTico-Images: validate and optimize uploads with Sharp, store assets in Cloudinary, and coordinate scoped entity references, upload reconciliation, and deletion protection.",
+            "MacheTico-WhatsApp: integrate WAHA session management and text/image dispatch, verify signed webhooks, deduplicate events, and reconcile uncertain sends without automatic resubmission.",
+            "MacheTico-Email: implement scoped Nodemailer/SMTP submission with TLS, input validation, idempotency reservations, and explicit partial-acceptance and uncertain-outcome states.",
+            "MacheTico-Payments: implement ONVO payment intents, signed HMAC webhooks, transactional event deduplication, and provider reconciliation with amount, currency, and reference validation."
+          ],
+          "technologies": [
+            "Node.js 24",
+            "TypeScript",
+            "Express 5",
+            "MongoDB",
+            "owl-expressjs-utils",
+            "REST APIs",
+            "Sharp",
+            "Cloudinary",
+            "WAHA",
+            "Nodemailer",
+            "SMTP",
+            "ONVO",
+            "HMAC",
+            "JavaScript Obfuscator"
+          ]
+        },
         {
           "id": "taurus",
           "summary": "Modular business platform connecting an Angular application to a TypeScript REST API for catalog, inventory, sales, buyer checkout, and QR table ordering.",

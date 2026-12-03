@@ -18,6 +18,28 @@ requires a build. Backend loading, authentication, and editing are future work.
 Spanish translations remain in `src/i18n.tsx`; update them when changing
 translated content.
 
+### MacheTico backend service evidence
+
+Reviewed the seven companion repositories on December 2, 2026: their READMEs,
+architecture documents, service implementations, and test inventories.
+The services are grouped under MacheTico in the interactive and printable CV.
+
+| Repository | Scope reflected in the CV |
+| --- | --- |
+| `../MacheTico-Auth` | Revocable opaque sessions, expiration, scoped grants and introspection |
+| `../MacheTico-Catalog` | Products/prices, dated promotions, transactional stock ledger and idempotency |
+| `../MacheTico-Subscriptions` | Versioned plans, user/organization entitlements, trials and audited lifecycle |
+| `../MacheTico-Images` | Sharp optimization, Cloudinary storage, scoped relations and reconciliation |
+| `../MacheTico-WhatsApp` | WAHA sessions, text/images, signed events and explicit reconciliation |
+| `../MacheTico-Email` | TLS SMTP delivery, retry reservations and partial/uncertain acceptance |
+| `../MacheTico-Payments` | ONVO intents, signed webhooks, event deduplication and reconciliation |
+
+These are implemented independent services with local verification tooling.
+The CV does not claim production deployment, consumer migration, live provider
+transactions, automatic recurring billing, or exactly-once external delivery.
+Protected build and artifact-test workflows are shared engineering work; the
+service suites were inspected, not rerun as part of this CV content update.
+
 ### Full stack project evidence
 
 Taurus, Megaphone Messenger, Folio (Lawyer-up), and machetico-ui belong to
